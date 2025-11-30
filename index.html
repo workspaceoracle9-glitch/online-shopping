@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty Empire 24 | Luxurious Fashion & Lifestyle</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top p-3">
+        <div class="container">
+            <a class="navbar-brand animate__animated animate__fadeInLeft" href="index.html">
+                <i class="fas fa-gem text-gold me-2"></i>Beauty Empire 24
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-uppercase small fw-bold">
+                    <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#shop">Collection</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#trends">Trends</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#news">News</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tracking.html">Track Order</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section (F-Shape Focus) -->
+    <header id="hero" class="hero-section d-flex align-items-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 text-white animate__animated animate__fadeInUp">
+                    <h4 class="text-gold text-uppercase letter-spacing-2 mb-3">Lagos Trade Fair Exclusive</h4>
+                    <h1 class="display-2 fw-bold mb-4">Elegance Redefined.</h1>
+                    <p class="lead mb-5">Discover the finest selection of luxury handbags and trending footwear. From
+                        the heart of Ochanja to the world.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#shop" class="btn btn-gold btn-lg px-5">Shop Now</a>
+                        <a href="#trends" class="btn btn-outline-light btn-lg px-5">View Trends</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Product Showcase (Trending Footwear & Handbags) -->
+    <section id="shop" class="py-5 bg-light">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="display-5 fw-bold font-serif">Curated Collections</h2>
+                    <p class="text-muted">Handpicked for the elegant woman.</p>
+                </div>
+            </div>
+
+            <!-- Filter -->
+            <div class="d-flex justify-content-center mb-5">
+                <button class="btn btn-dark rounded-pill px-4 me-2 active" onclick="filterProducts('all')">All</button>
+                <button class="btn btn-outline-dark rounded-pill px-4 me-2"
+                    onclick="filterProducts('Footwear')">Footwear</button>
+                <button class="btn btn-outline-dark rounded-pill px-4"
+                    onclick="filterProducts('Handbags')">Handbags</button>
+            </div>
+
+            <div class="row g-4" id="product-grid">
+                <!-- Products injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Fashion Trends & Celebrity Lifestyle -->
+    <section id="trends" class="py-5 bg-white">
+        <div class="container">
+            <div class="row align-items-center mb-5">
+                <div class="col-md-6">
+                    <h2 class="display-5 fw-bold font-serif">Fashion & Lifestyle</h2>
+                    <p class="lead text-muted">What's trending in Lagos and beyond.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="#" class="btn btn-link text-dark fw-bold">View All Posts <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card bg-dark text-white border-0 h-100 overlay-card">
+                        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            class="card-img h-100 object-fit-cover opacity-75" alt="Trend">
+                        <div class="card-img-overlay d-flex flex-column justify-content-end p-4">
+                            <span class="badge bg-gold mb-2 w-auto">Celebrity Style</span>
+                            <h3 class="card-title">Top 5 Red Carpet Looks from AMVCA 2025</h3>
+                            <p class="card-text">See how our local stars are redefining elegance.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="row g-4">
+                        <div class="col-12">
+                            <div class="d-flex align-items-center p-3 border rounded hover-shadow">
+                                <img src="https://images.unsplash.com/photo-1515347619252-60a6bf4fffce?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                                    class="rounded me-3" width="100" height="100" alt="Trend">
+                                <div>
+                                    <h5 class="fw-bold mb-1">The Rise of 'Ochanja Chic'</h5>
+                                    <p class="text-muted small mb-0">How local markets are influencing global fashion.
+                                    </p>
+                                    <a href="#" class="text-gold small fw-bold">Read More</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="d-flex align-items-center p-3 border rounded hover-shadow">
+                                <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                                    class="rounded me-3" width="100" height="100" alt="Trend">
+                                <div>
+                                    <h5 class="fw-bold mb-1">Heels vs. Flats: The Lagos Debate</h5>
+                                    <p class="text-muted small mb-0">Navigating the island traffic in style.</p>
+                                    <a href="#" class="text-gold small fw-bold">Read More</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Local Nigeria News -->
+    <section id="news" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold font-serif mb-5">Local Headlines</h2>
+            <div class="row g-4" id="news-grid">
+                <!-- News injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Client Comments & Testimonials -->
+    <section class="py-5 bg-black text-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold font-serif text-gold">Client Love</h2>
+                <p class="text-white-50">What our beautiful customers are saying.</p>
+            </div>
+
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner" id="comments-container">
+                    <!-- Comments injected via JS -->
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+
+            <!-- Add Comment Form -->
+            <div class="row justify-content-center mt-5">
+                <div class="col-md-6">
+                    <div class="card bg-dark border-gold">
+                        <div class="card-body">
+                            <h5 class="text-gold mb-3">Leave a Comment</h5>
+                            <form id="commentForm">
+                                <div class="mb-3">
+                                    <input type="text" class="form-control bg-secondary text-white border-0"
+                                        placeholder="Your Name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <textarea class="form-control bg-secondary text-white border-0" rows="3"
+                                        placeholder="Share your experience..." required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-gold w-100">Post Comment</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Footer -->
+    <footer class="bg-black text-white py-5 border-top border-secondary">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h3 class="text-gold font-serif mb-3">Beauty Empire 24</h3>
+                    <p class="text-white-50">Your number one destination for luxury fashion in Nigeria. From Lagos Trade
+                        Fair to your doorstep.</p>
+                    <div class="d-flex gap-3 mt-3">
+                        <a href="#" class="text-white"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-twitter fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="text-white mb-3">Quick Links</h5>
+                    <ul class="list-unstyled text-white-50">
+                        <li><a href="#shop" class="text-decoration-none text-white-50">Shop Collection</a></li>
+                        <li><a href="tracking.html" class="text-decoration-none text-white-50">Track Order</a></li>
+                        <li><a href="#trends" class="text-decoration-none text-white-50">Fashion Blog</a></li>
+                        <li><a href="#" class="text-decoration-none text-white-50">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="text-white mb-3">Newsletter</h5>
+                    <p class="text-white-50 small">Subscribe for exclusive offers and trend alerts.</p>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control bg-dark border-secondary text-white"
+                            placeholder="Email Address">
+                        <button class="btn btn-gold" type="button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5 pt-4 border-top border-secondary">
+                <p class="mb-0 small text-white-50">&copy; 2025 Beauty Empire 24. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Purchase Modal -->
+    <div class="modal fade" id="purchaseModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content bg-dark text-white border-gold">
+                <div class="modal-header border-secondary">
+                    <h5 class="modal-title text-gold"><i class="fas fa-check-circle me-2"></i>Order Confirmed!</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center py-4">
+                    <p class="lead">Thank you for shopping with Beauty Empire 24.</p>
+                    <p>Your Tracking Number is:</p>
+                    <h2 class="text-gold fw-bold letter-spacing-2" id="modalTrackingNum">BE24-XXXX-XX</h2>
+                    <p class="text-white-50 small mt-3">Use this number to track your delivery.</p>
+                </div>
+                <div class="modal-footer border-secondary">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="tracking.html" class="btn btn-gold">Track Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

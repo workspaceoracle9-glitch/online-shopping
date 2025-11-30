@@ -1,0 +1,134 @@
+/* Global Styles */
+:root {
+    --gold: #d4af37;
+    --dark-gold: #aa8c2c;
+    --black: #000000;
+    --dark-grey: #1a1a1a;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f8f9fa;
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+.font-serif {
+    font-family: 'Playfair Display', serif;
+}
+
+.text-gold {
+    color: var(--gold) !important;
+}
+
+.bg-black {
+    background-color: var(--black) !important;
+}
+
+.bg-gold {
+    background-color: var(--gold) !important;
+    color: var(--black);
+}
+
+.btn-gold {
+    background-color: var(--gold);
+    border: 2px solid var(--gold);
+    color: var(--black);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.btn-gold:hover {
+    background-color: transparent;
+    color: var(--gold);
+}
+
+.border-gold {
+    border-color: var(--gold) !important;
+}
+
+.letter-spacing-2 {
+    letter-spacing: 2px;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    margin-top: -76px;
+    /* Offset navbar */
+    padding-top: 76px;
+}
+
+/* Product Cards */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-top {
+    height: 300px;
+    object-fit: cover;
+}
+
+.overlay-card {
+    overflow: hidden;
+}
+
+.overlay-card .card-img {
+    transition: transform 0.5s ease;
+}
+
+.overlay-card:hover .card-img {
+    transform: scale(1.1);
+}
+
+.hover-shadow:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    background-color: #fff;
+    cursor: pointer;
+}
+
+/* Carousel */
+.carousel-item {
+    min-height: 200px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: var(--gold);
+    border-radius: 50%;
+    padding: 10px;
+}
+
+/* Navbar */
+.navbar {
+    transition: background-color 0.3s ease;
+}
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.8) !important;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--gold) !important;
+}
+
+/* Footer */
+footer a:hover {
+    color: var(--gold) !important;
+}

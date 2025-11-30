@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Order | Beauty Empire 24</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .timeline {
+            border-left: 3px solid #d4af37;
+            padding-left: 20px;
+            margin-left: 20px;
+            position: relative;
+        }
+
+        .timeline-item {
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .timeline-item::before {
+            content: '';
+            width: 15px;
+            height: 15px;
+            background: #d4af37;
+            border-radius: 50%;
+            position: absolute;
+            left: -29px;
+            top: 5px;
+        }
+
+        .timeline-date {
+            font-size: 0.85rem;
+            color: #6c757d;
+        }
+
+        .timeline-content h5 {
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-crown text-warning me-2"></i>Beauty Empire 24
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#shop">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="tracking.html">Track Order</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Tracking Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="card shadow-lg">
+                        <div class="card-body p-5">
+                            <h2 class="text-center mb-4">Track Your Shipment</h2>
+                            <p class="text-center text-muted mb-4">Enter your tracking number to see the current status
+                                of your delivery.</p>
+
+                            <form id="trackingForm" class="d-flex mb-5">
+                                <input type="text" id="trackingInput" class="form-control form-control-lg me-2"
+                                    placeholder="e.g. BE24-1001-US" required>
+                                <button type="submit" class="btn btn-warning btn-lg text-white fw-bold">Track</button>
+                            </form>
+
+                            <!-- Tracking Result -->
+                            <div id="trackingResult" class="d-none">
+                                <div class="alert alert-info d-flex align-items-center mb-4">
+                                    <i class="fas fa-shipping-fast fa-2x me-3"></i>
+                                    <div>
+                                        <h5 class="mb-0">Tracking ID: <span id="displayTrackingId"
+                                                class="fw-bold"></span></h5>
+                                        <p class="mb-0 small">Estimated Delivery: <span id="estimatedDelivery"></span>
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="timeline" id="timelineContainer">
+                                    <!-- Timeline items injected by JS -->
+                                </div>
+                            </div>
+
+                            <!-- Error Message -->
+                            <div id="trackingError" class="alert alert-danger d-none">
+                                <i class="fas fa-exclamation-circle me-2"></i> Tracking number not found. Please check
+                                and try again.
+                            </div>
+
+                            <!-- Sample Numbers Hint -->
+                            <div class="mt-4 p-3 bg-light rounded border">
+                                <p class="mb-2 fw-bold small text-uppercase text-muted">Sample Tracking Numbers (For
+                                    Demo):</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge bg-secondary cursor-pointer"
+                                        onclick="fillTracking('BE24-1001-US')">BE24-1001-US</span>
+                                    <span class="badge bg-secondary cursor-pointer"
+                                        onclick="fillTracking('BE24-2023-UK')">BE24-2023-UK</span>
+                                    <span class="badge bg-secondary cursor-pointer"
+                                        onclick="fillTracking('BE24-5500-NG')">BE24-5500-NG</span>
+                                    <span class="badge bg-secondary cursor-pointer"
+                                        onclick="fillTracking('BE24-9988-CA')">BE24-9988-CA</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4 mt-auto">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2025 Beauty Empire 24. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        function fillTracking(id) {
+            document.getElementById('trackingInput').value = id;
+        }
+    </script>
+</body>
+
+</html>
